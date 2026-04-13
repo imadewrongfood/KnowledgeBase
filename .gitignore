@@ -1,0 +1,27 @@
+# Dependency directories
+node_modules/
+.venv/
+
+# IDE directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+
+# Database files
+*.db
+
+# Build files
+dist/
+build/
+
+# Log files
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
